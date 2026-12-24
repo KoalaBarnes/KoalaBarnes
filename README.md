@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hello, I'm KoalaBarnes 🛠️
 
-<!--
-**KoalaBarnes/KoalaBarnes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Researcher · Debugging something, probably
 
-Here are some ideas to get you started:
+I'm a researcher. Curious developer, occasional writer. Writing from Santa Monica, United States.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Spoken languages
+
+- Danish & Spanish speaker
+
+## What I'm up to
+
+- 🔨 Building my dotfiles
+- 🧪 Exploring debugging
+- 📚 Learning Ruby and C++
+
+## Toolbox
+
+- SQL & PostgreSQL, JavaScript & Node.js, SQL, Python & Flask, HTML & CSS, Zig, Kotlin
+
+## Off-screen
+
+- Enjoys films
+- Will happily debate editor themes
+
+## Off the clock
+
+- ⚡ My first program was a calculator in BASIC.
